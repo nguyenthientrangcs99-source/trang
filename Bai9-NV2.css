@@ -1,0 +1,33 @@
+/* Tiêu đề chính */
+.blue {
+    font-family: Verdana;
+    font-size: 25px;
+    color: blue;
+    font-weight: bold;
+}
+
+/* Tiêu đề mục */
+.pink {
+    color:darkpink ;
+    font-weight: bold;
+}
+
+/* Nhãn chữ */
+.red {
+    color: darkred;
+}
+
+/* Ô nhập màu trắng */
+input.white {
+    background-color: white;
+    width: 200px;
+}
+
+/* Nút góp ý màu xanh */
+input.blue {
+    background-color: steelblue;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+}
